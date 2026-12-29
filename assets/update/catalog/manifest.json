@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 20008004100903,
-  "minSupportedContentVersion": 20008004100902,
-  "generatedAt": "2026-09-19T09:47:00Z",
+  "contentVersion": 20008004100904,
+  "minSupportedContentVersion": 20006003100702,
+  "generatedAt": "2026-12-22T05:09:55Z",
   "patches": [
     {
       "fromContentVersion": 20008004100902,
@@ -10,6 +10,14 @@
       "url": "catalog-patch-20008004100902-20008004100903.json.gz",
       "size": 2120,
       "sha256": "a1c1eae1ab3d447aee8d83cd85233254f98a4f1d9e7c7598c27bc9d8f885aad0",
+      "compression": "gzip"
+    },
+    {
+      "fromContentVersion": 20008004100903,
+      "toContentVersion": 20008004100904,
+      "url": "20008004100903-20008004100904.json.gz",
+      "size": 4183,
+      "sha256": "74d1e3861350c6871dcb8adc0a815001e483273ea747c4a1c2b01a3bd7c0dd2d",
       "compression": "gzip"
     }
   ]
